@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaMarket - O'zbekistonning Eng Katta Do'koni</title>
+    <!-- Favicon (Tabdagi rasm) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563eb'/><text y='.9em' font-size='90' x='50%' text-anchor='middle' fill='white'>🛒</text></svg>">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- HEADER TOP -->
+    <div class="header-top">
+        <div class="container" style="display: flex; justify-content: space-between;">
+            <div><i class="fas fa-phone-alt"></i> +998 90 123 45 67</div>
+            <div><i class="fas fa-truck"></i> Bepul yetkazib berish</div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="header-main">
+        <div class="container header-row">
+            <div class="mobile-menu-btn" onclick="toggleMobileNav()"><i class="fas fa-bars"></i></div>
+            
+            <!-- YANGI LOGO QISMI -->
+            <a href="#" class="logo">
+                <svg width="45" height="45" viewBox="0 0 100 100" style="margin-right: 10px;">
+                    <circle cx="50" cy="50" r="48" fill="#2563eb"></circle>
+                    <g transform="translate(25, 25) scale(0.5)">
+                        <path d="M80,40H70V30a30,30,0,0,0-60,0V40H0V90a10,10,0,0,0,10,10H80a10,10,0,0,0,10-10V40ZM50,80A15,15,0,1,1,65,65,15,15,0,0,1,50,80ZM70,40H30V30a20,20,0,0,1,40,0Z" fill="white"></path>
+                    </g>
+                    <path d="M30 55 L45 70 L75 35" stroke="#f59e0b" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">
+                    <span style="font-size: 24px; font-weight: 800; color: #1e293b;">Mega<span style="color: #2563eb;">Market</span></span>
+                    <span style="display: block; font-size: 10px; color: #64748b; letter-spacing: 2px; margin-top: -5px;">ONLINE STORE</span>
+                </div>
+            </a>
+            <!-- LOGO TUGADI -->
+
+            <div class="search-box">
+                <input type="text" placeholder="Mahsulotlarni qidiring...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="header-actions">
+                <div class="action-btn"><i class="far fa-heart"></i><span>Sevimli</span></div>
+                <div class="action-btn"><i class="far fa-user"></i><span>Kabinet</span></div>
+                <div class="action-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Savat</span>
+                    <div class="cart-count" id="cart-count">0</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAV BAR -->
+    <nav class="nav-bar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#"><i class="fas fa-th-large"></i> Kategoriyalar</a></li>
+                <li><a href="#">Bosh sahifa</a></li>
+                <li><a href="#">Chegirmalar</a></li>
+                <li><a href="#">Yangiliklar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div style="text-align: right; padding-bottom: 20px;"><i class="fas fa-times fa-2x" onclick="toggleMobileNav()" style="cursor:pointer;"></i></div>
+        <ul style="display: flex; flex-direction: column; gap: 15px;">
+            <li><a href="#" style="font-size: 18px; font-weight: 600;">Bosh sahifa</a></li>
+            <li><a href="#" style="font-size: 18px; font-weight: 600;">Kategoriyalar</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="container hero-section">
+        <div class="hero-grid">
+            <div class="hero-main">
+                <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1400&q=80" alt="Sale">
+                <div class="hero-content">
+                    <h1>Katta Yozgi Aksiya</h1>
+                    <p>Barcha mahsulotlarga 50% gacha chegirma</p>
+                    <a href="#products" class="btn-shop">Xarid qilish</a>
+                </div>
+            </div>
+            <div class="hero-sidebar">
+                <div class="side-banner">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" alt="Tech">
+                    <div class="side-overlay"><h3 style="font-weight: 800;">Gadjetlar</h3><p>-20%</p></div>
+                </div>
+                <div class="side-banner">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" alt="Fashion">
+                    <div class="side-overlay"><h3 style="font-weight: 800;">Kiyimlar</h3><p>Yangi</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS & OTHER PARTS -->
+    <section class="container">
+        <div class="features">
+            <div class="feature-box"><i class="fas fa-truck"></i><h4>Bepul yetkazish</h4></div>
+            <div class="feature-box"><i class="fas fa-undo"></i><h4>Qaytarish</h4></div>
+            <div class="feature-box"><i class="fas fa-headset"></i><h4>Qo'llab-quvvatlash</h4></div>
+            <div class="feature-box"><i class="fas fa-shield-alt"></i><h4>Xavfsizlik</h4></div>
+        </div>
+    </section>
+
+    <section class="container" id="products">
+        <div class="section-title">
+            <h2><i class="fas fa-bolt" style="color: var(--accent);"></i> Chegirmali Mahsulotlar</h2>
+            <div class="countdown" id="countdown">
+                <div><span id="hours">08</span> Soat</div>
+                <div><span id="minutes">45</span> Daqiqa</div>
+                <div><span id="seconds">30</span> Soniya</div>
+            </div>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>MegaMarket</h3>
+                    <p style="font-size: 14px;">Zamonaviy va sifatli mahsulotlar uchun eng ishonchli platforma.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Havolalar</h3>
+                    <ul><li><a href="#">Biz haqimizda</a></li><li><a href="#">Yetkazib berish</a></li></ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Bog'lanish</h3>
+                    <p>Toshkent, Chilonzor</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 MegaMarket.</p></div>
+        </div>
+    </footer>
+
+    <!-- SIDEBAR CART -->
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Savat (<span id="cart-total-items">0</span>)</h2>
+            <i class="fas fa-times close-cart" onclick="toggleCart()"></i>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Jami:</span><span id="total-price">0 so'm</span></div>
+            <button class="btn-checkout">Buyurtma berish</button>
+        </div>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
